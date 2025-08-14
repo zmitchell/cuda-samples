@@ -1,0 +1,13 @@
+version = 1
+
+[install]
+cuda_toolkit = { pkg-path = "cudaPackages.cudatoolkit", systems = ["aarch64-linux", "x86_64-linux"] }
+cuda_rt = { pkg-path = "cudaPackages.cuda_cudart", systems = ["aarch64-linux", "x86_64-linux"], priority = 3 }
+
+# Additional build tools
+cmake.pkg-path = "cmake"
+gnumake.pkg-path = "gnumake"
+gcc.pkg-path = "gcc"
+
+# Dependencies for the samples
+x11 = { pkg-path = "x11", pkg-group = "extras" }
